@@ -1,0 +1,40 @@
+.section { padding-top: var(--section); text-align: center; overflow: hidden; }
+.rail {
+  --u: 320px; position: relative; height: 660px; margin-top: 64px;
+  touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab;
+}
+.rail[data-dragging] { cursor: grabbing; }
+.post {
+  position: absolute; top: 50%; left: 50%; width: 270px; height: 480px; border-radius: 22px; overflow: hidden;
+  will-change: transform; cursor: inherit; background: #111; -webkit-tap-highlight-color: transparent;
+}
+.post:hover { filter: brightness(1.6); }
+.cover { object-fit: cover; pointer-events: none; }
+.contain { object-fit: contain; pointer-events: none; }
+.blur { object-fit: cover; filter: blur(22px) brightness(.55); transform: scale(1.2); pointer-events: none; }
+.post > i, .screen > i { position: absolute; inset: 55% 0 0; z-index: 1; background: linear-gradient(to top, rgba(0,0,0,.8), rgba(0,0,0,0)); }
+.meta { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 2; text-align: left; font-size: 14px; line-height: 1.35; }
+.meta b, .cap b { display: block; font-weight: 600; margin-bottom: 4px; font-size: 13px; }
+.meta b span, .cap b span { font-weight: 400; color: #c9c8c4; margin-left: 6px; }
+.phone {
+  position: absolute; top: 50%; left: 50%; z-index: 20; width: 300px; height: 620px; transform: translate(-50%, -50%);
+  border-radius: 48px; background: #1b1b1d; padding: 12px; border: 1px solid var(--line); cursor: pointer;
+}
+.notch { position: absolute; top: 12px; left: 50%; z-index: 3; width: 96px; height: 28px; margin-left: -48px; border-radius: 20px; background: #000; }
+.screen { position: relative; display: block; width: 100%; height: 100%; border-radius: 37px; overflow: hidden; background: #000; }
+.layer { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; }
+.layer.shown { opacity: 1; }
+.cap { position: absolute; left: 20px; right: 20px; bottom: 28px; z-index: 2; text-align: left; font-size: 16px; line-height: 1.35; animation: fade .6s ease both; }
+.cap b { font-size: 14px; margin-bottom: 6px; }
+.follow { margin-top: 48px; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+@media (max-width: 720px) {
+  .section { padding-top: 120px; }
+  .rail { --u: 250px; height: 520px; margin-top: 40px; }
+  .post { width: 216px; height: 384px; }
+  .phone { width: 240px; height: 496px; border-radius: 40px; padding: 10px; }
+  .notch { top: 10px; width: 80px; height: 24px; margin-left: -40px; }
+  .screen { border-radius: 31px; }
+  .cap { font-size: 14px; left: 16px; right: 16px; bottom: 22px; }
+}
+@media (hover: none) { .post:hover { filter: none; } }

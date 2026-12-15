@@ -1,0 +1,5 @@
+/* The form on its own, in a single readable column lined up with the hero text. */
+.section { max-width: calc(760px + 2 * var(--gut)); padding: 120px var(--gut) var(--section); }
+@media (max-width: 720px) {
+  .section { padding-top: 48px; }
+}

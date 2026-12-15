@@ -1,0 +1,42 @@
+.section { padding: var(--section) var(--gut) 0; }
+.head { text-align: center; }
+.head :global(.sub) { margin-top: 16px; font-size: 18px; }
+
+/* transformations: two pairs per row on desktop */
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px 24px; max-width: 1240px; margin: 64px auto 0; }
+/* five pairs: the last one sits centred on its own row */
+.item:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 12px); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.pair figure { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--card); }
+.pair img { object-fit: cover; }
+.pair figcaption { position: absolute; left: 12px; bottom: 12px; font-size: 13px; font-weight: 500; color: var(--ink); background: var(--white); padding: 4px 10px; }
+.who { margin-top: 20px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; }
+.who span { color: var(--dim); font-weight: 400; }
+
+/* quotes: an editorial list, name on the left, words on the right */
+.quotes { max-width: 1240px; margin: 72px auto 0; border-top: 1px solid var(--line); }
+.quote { display: grid; grid-template-columns: 3fr 8fr; gap: 48px; padding: 48px 0; border-bottom: 1px solid var(--line); }
+.name p { font-size: 28px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+.name span { display: block; margin-top: 8px; font-size: 15px; color: var(--dim); }
+.quote blockquote { font-size: 22px; line-height: 1.5; color: var(--text-2); max-width: 760px; }
+.quote blockquote p + p { margin-top: 16px; }
+.quote blockquote p:first-child::before { content: "“"; }
+.quote blockquote p:last-child::after { content: "”"; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; gap: 56px; }
+  .item:last-child:nth-child(odd) { width: auto; justify-self: stretch; }
+}
+@media (max-width: 720px) {
+  .section { padding-top: 112px; }
+  .head :global(.sub) { font-size: 16px; }
+  .grid { margin-top: 40px; gap: 48px; }
+  .pair figcaption { left: 8px; bottom: 8px; font-size: 12px; }
+  .who { font-size: 18px; margin-top: 14px; }
+  .quotes { margin-top: 40px; }
+  .quote { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .name p { font-size: 22px; }
+  .name span { font-size: 14px; margin-top: 4px; }
+  .quote blockquote { font-size: 17px; }
+  .cta { margin-top: 48px; }
+}

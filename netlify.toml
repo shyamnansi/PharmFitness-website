@@ -1,0 +1,8 @@
+# Static export. Drag-and-drop: drop the `out` folder (or pharm-fitness-netlify.zip contents).
+# Git deploy: Netlify runs the build below and publishes `out`.
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"

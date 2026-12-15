@@ -1,0 +1,8 @@
+# Old static-site addresses -> new pages (keeps Instagram, Google and email links working)
+/index.html                 /              301
+/about.html                 /about         301
+/testimonials.html          /testimonials  301
+/contact.html               /apply         301
+/thanks.html                /apply         301
+/privacy-policy.html        /privacy       301
+/terms-and-conditions.html  /terms         301

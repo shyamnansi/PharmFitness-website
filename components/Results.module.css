@@ -1,0 +1,44 @@
+.section { --rest: 400px; padding: var(--section) var(--gut) 0; text-align: center; }
+.lede { margin-top: 16px; font-size: 18px; }
+.stage { display: grid; touch-action: pan-y; }
+.slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility 0s linear .8s; }
+.active { opacity: 1; visibility: visible; transition: opacity .8s ease, visibility 0s; }
+.pair { display: flex; justify-content: center; gap: 4px; margin-top: 48px; }
+.pair figure { position: relative; width: 360px; aspect-ratio: 4 / 5; }
+.pair img { object-fit: cover; }
+.pair figcaption { position: absolute; left: 14px; bottom: 14px; font-size: 14px; font-weight: 500; color: var(--ink); background: var(--white); padding: 4px 10px; }
+.who { margin-top: 24px; font-size: 22px; font-weight: 500; }
+.who span { color: var(--dim); font-weight: 400; }
+.quote { font-size: 20px; color: var(--text-2); max-width: 560px; margin: 12px auto 0; }
+.ctrl { display: flex; justify-content: center; align-items: center; gap: 20px; margin-top: 28px; }
+.ctrl > button { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #4a4a4c; transition: border-color .2s; }
+.ctrl > button:hover { border-color: var(--white); }
+.bars { display: flex; }
+.bars button { padding: 21px 3px; }
+.bars i { display: block; width: 16px; height: 2px; background: #4a4a4c; transition: width .3s, background-color .3s; }
+.bars .on i { width: 32px; background: var(--white); }
+/* Desktop: bigger photos, tighter text, and the photos size to the window height so the
+   whole section (heading to "Read all client stories") fits on one screen under the header. */
+@media (min-width: 721px) {
+  .section h2 { font-size: 56px; }
+  .lede { margin-top: 10px; font-size: 17px; }
+  .pair { margin-top: 28px; }
+  .pair figure { width: auto; height: clamp(300px, calc(100vh - var(--rest)), 560px); }
+  .who { margin-top: 16px; font-size: 19px; }
+  .quote { font-size: 17px; margin-top: 6px; max-width: 600px; }
+  .ctrl { margin-top: 16px; }
+  .ctrl > button { width: 40px; height: 40px; }
+  .bars button { padding: 19px 3px; }
+  .all { margin-top: 6px; }
+}
+.all { display: inline-block; margin-top: 20px; color: var(--text-2); }
+.all:hover { color: var(--white); }
+@keyframes fade { from { opacity: 0; } }
+@media (max-width: 720px) {
+  .section { padding-top: 120px; }
+  .pair { margin-top: 40px; }
+  .pair figure { width: 50%; }
+  .pair figcaption { left: 10px; bottom: 10px; font-size: 13px; }
+  .who { font-size: 19px; }
+  .quote { font-size: 17px; }
+}

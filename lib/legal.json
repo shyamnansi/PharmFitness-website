@@ -1,0 +1,583 @@
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "lede": "How we collect, use, store and protect your personal data, in plain English and in line with UK data protection law.",
+  "effective": [
+   "Effective 1 March 2026",
+   "UK Data Protection Law",
+   "Magna Heath LTD"
+  ],
+  "intro": "This Privacy Policy explains how Magna Heath LTD, trading as Pharm Fitness, collects, uses, stores and protects your personal data. We are committed to handling your data transparently and lawfully in accordance with UK data protection laws.",
+  "sections": [
+   {
+    "h": "Introduction",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "This policy applies when you visit our website, contact us, enquire about our services, or interact with our advertisements on platforms such as Facebook and Instagram."
+     }
+    ]
+   },
+   {
+    "h": "Who we are",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We are Magna Heath LTD, trading as Pharm Fitness, a personal training business based in Loughborough, Leicestershire."
+     },
+     {
+      "t": "address",
+      "v": [
+       "Magna Heath LTD",
+       "Trading as Pharm Fitness",
+       "Unit 29 Technology Centre, Epinal Way",
+       "Loughborough, Leicestershire, LE11 3GE",
+       "Email: shyam.nansi@gmail.com"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "What personal data we collect",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We may collect the following types of personal data."
+     },
+     {
+      "t": "sub",
+      "v": "Information you provide directly"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Name",
+       "Email address",
+       "Telephone number",
+       "Date of birth / age",
+       "Health & fitness info",
+       "Fitness goals",
+       "Form submissions",
+       "Social media enquiries"
+      ]
+     },
+     {
+      "t": "sub",
+      "v": "Collected automatically"
+     },
+     {
+      "t": "list",
+      "v": [
+       "IP address",
+       "Browser & device info",
+       "Pages visited",
+       "Referral source",
+       "Form interactions",
+       "Cookie & tracking data"
+      ]
+     },
+     {
+      "t": "sub",
+      "v": "Advertising & analytics tools"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Meta Pixel",
+       "Google Analytics",
+       "Website cookies"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "How we use your personal data",
+    "blocks": [
+     {
+      "t": "list",
+      "v": [
+       "Responding to enquiries and providing service information",
+       "Booking consultations, assessments, or training sessions",
+       "Delivering personal training services",
+       "Communicating about your fitness goals or programme",
+       "Improving our website, services, and user experience",
+       "Measuring the effectiveness of our marketing and advertising",
+       "Showing relevant advertisements to interested audiences",
+       "Retargeting website visitors through Meta platforms",
+       "Maintaining business records and legal compliance"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Lawful basis for processing",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Under UK data protection law, we rely on one or more of the following legal bases."
+     },
+     {
+      "t": "defs",
+      "v": [
+       [
+        "Consent",
+        "Where you have given permission, such as accepting cookies or opting in to marketing."
+       ],
+       [
+        "Contract",
+        "Where processing is necessary to provide services you have requested."
+       ],
+       [
+        "Legitimate interests",
+        "Where processing is necessary to operate, improve, and market our business, provided your rights are not overridden."
+       ],
+       [
+        "Legal obligation",
+        "Where we must process data to comply with legal requirements."
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "v": "If you provide health-related information, we only process it where necessary for providing personal training services and where you have chosen to share it."
+     }
+    ]
+   },
+   {
+    "h": "Advertising and Meta ads",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We advertise on Meta platforms including Facebook and Instagram. Our website may use the Meta Pixel, which allows us to:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Measure the effectiveness of our advertising",
+       "Understand how visitors interact with our website after seeing an advert",
+       "Show relevant adverts to people who have visited our website",
+       "Create retargeting audiences and similar audiences for advertising"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "Meta may collect or receive information from our website and use it in accordance with its own privacy policies. You can control how Meta uses your information through your Facebook or Instagram advertising settings."
+     }
+    ]
+   },
+   {
+    "h": "Cookies",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Our website may use cookies and similar technologies to ensure the website functions correctly, understand visitor behaviour, improve performance, and support marketing activities."
+     },
+     {
+      "t": "p",
+      "v": "Where required, we will request your consent before placing non-essential cookies on your device. You can manage cookies through your browser settings."
+     }
+    ]
+   },
+   {
+    "h": "Marketing communications",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "If you contact us or request information about our services, we may communicate with you about personal training, consultations, or relevant offers. You may opt out of marketing communications at any time by contacting us."
+     },
+     {
+      "t": "p",
+      "v": "We do not sell your personal data to third parties."
+     }
+    ]
+   },
+   {
+    "h": "Sharing personal data",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We may share your personal data with trusted third-party providers where necessary to operate our business:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Website hosting",
+       "CRM tools",
+       "Email providers",
+       "Payment processors",
+       "Analytics providers",
+       "Meta (advertising)"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "These providers only process personal data on our behalf and must do so securely."
+     }
+    ]
+   },
+   {
+    "h": "International data transfers",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Some third-party services we use may process personal data outside the United Kingdom. Where this occurs, we take reasonable steps to ensure appropriate safeguards are in place to protect your information."
+     }
+    ]
+   },
+   {
+    "h": "Data retention",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We retain personal data only for as long as necessary to fulfil the purposes for which it was collected, including managing enquiries, providing services, and maintaining records for legal, tax, or regulatory purposes."
+     }
+    ]
+   },
+   {
+    "h": "Your data protection rights",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Under UK data protection law, you may have the right to:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Access your personal data",
+       "Correct inaccurate data",
+       "Request deletion of your data",
+       "Object to or restrict processing",
+       "Withdraw consent at any time",
+       "Request data portability"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "You also have the right to lodge a complaint with the Information Commissioner's Office (ICO) if you believe your data has been handled improperly."
+     }
+    ]
+   },
+   {
+    "h": "Data security",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We implement reasonable technical and organisational measures to protect personal data from loss, misuse, unauthorised access, disclosure, or alteration. However, no internet transmission or storage system can be guaranteed to be completely secure."
+     }
+    ]
+   },
+   {
+    "h": "Third-party websites",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Our website may contain links to third-party websites or services. We are not responsible for the privacy practices of those websites and encourage you to review their privacy policies separately."
+     }
+    ]
+   },
+   {
+    "h": "Changes to this policy",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We may update this Privacy Policy from time to time to reflect changes in legal requirements, technology, or our services. Any updates will be published on this page."
+     }
+    ]
+   },
+   {
+    "h": "Contact",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "For any questions about this Privacy Policy or your personal data, please contact us."
+     },
+     {
+      "t": "address",
+      "v": [
+       "Magna Heath LTD",
+       "Trading as Pharm Fitness",
+       "Unit 29 Technology Centre, Epinal Way",
+       "Loughborough, Leicestershire, LE11 3GE",
+       "Email: shyam.nansi@gmail.com"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms & Conditions",
+  "lede": "The rules and responsibilities that govern your use of this website and our coaching services, set out in plain English.",
+  "effective": [
+   "Effective 1 March 2026",
+   "UK Consumer Law",
+   "Magna Heath LTD"
+  ],
+  "intro": "These Terms and Conditions set out the basis on which Magna Heath LTD, trading as Pharm Fitness (\"we\", \"us\", \"our\") provides personal training and nutrition coaching services. By using our website, submitting an application, or engaging us as a client, you (\"you\", \"the client\") agree to be bound by these terms.",
+  "sections": [
+   {
+    "h": "Who we are",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Pharm Fitness is the trading name of Magna Heath LTD, a company registered in England and Wales."
+     },
+     {
+      "t": "address",
+      "v": [
+       "Magna Heath LTD",
+       "Trading as Pharm Fitness",
+       "Unit 29 Technology Centre, Epinal Way",
+       "Loughborough, Leicestershire, LE11 3GE",
+       "Email: shyam.nansi@gmail.com"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "The services we provide",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We provide remote personal training and nutrition coaching to private individuals, delivered through:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Tailored nutrition plans built around your goals, preferences and lifestyle",
+       "Personalised training programmes",
+       "Weekly one-to-one virtual check-in calls",
+       "Daily WhatsApp support during the agreed coaching period"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "The specific package, duration and inclusions for your engagement are confirmed in writing before payment."
+     }
+    ]
+   },
+   {
+    "h": "Eligibility",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "To engage Pharm Fitness as a client you must:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Be 18 years of age or older",
+       "Be medically fit to undertake exercise and dietary changes",
+       "Provide accurate information about your health, training history and goals during onboarding",
+       "Inform us of any pre-existing medical conditions, injuries, or medications that may be relevant to your plan"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Health disclaimer",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Pharm Fitness does not provide medical advice. Our services are educational and motivational in nature. You should consult a qualified medical professional before beginning any new exercise programme or making significant changes to your diet, particularly if you have any pre-existing medical condition, are pregnant, or are taking prescription medication."
+     },
+     {
+      "t": "p",
+      "v": "You undertake all training and dietary changes at your own risk. If at any point during your engagement you experience pain, dizziness, or other symptoms, you agree to stop immediately and seek medical advice."
+     }
+    ]
+   },
+   {
+    "h": "Applications and acceptance",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Submitting an application form on this website is not a binding contract. We review every application personally and reserve the right to decline any application that is not a good fit for our coaching model. A contract is formed only once we confirm acceptance in writing and you complete payment for an agreed package."
+     }
+    ]
+   },
+   {
+    "h": "Pricing and payment",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Our coaching packages are priced on application. The current fee for your chosen package will be confirmed in writing before any payment is requested. Unless otherwise agreed in writing:"
+     },
+     {
+      "t": "list",
+      "v": [
+       "Full payment is due before coaching commences",
+       "Payment is made by bank transfer or other method we specify",
+       "All prices are quoted in pounds sterling (GBP) and are inclusive of VAT where applicable",
+       "Invoices and receipts are provided on request"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Cancellation and refunds",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Under the UK Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, you have a 14-day cooling-off period from the date your coaching contract is confirmed, during which you may cancel for any reason."
+     },
+     {
+      "t": "list",
+      "v": [
+       "If you cancel within the cooling-off period and coaching has not yet started, you will receive a full refund",
+       "If you cancel within the cooling-off period after coaching has started at your request, we may deduct a reasonable amount in respect of services already supplied",
+       "After the 14-day cooling-off period, fees are non-refundable except at our discretion"
+      ]
+     },
+     {
+      "t": "p",
+      "v": "If we need to cancel or pause your coaching due to circumstances on our side, we will agree a fair pro-rata refund or rescheduling with you."
+     }
+    ]
+   },
+   {
+    "h": "Your responsibilities as a client",
+    "blocks": [
+     {
+      "t": "list",
+      "v": [
+       "Provide honest, accurate information about your health, training and goals",
+       "Follow the agreed plan to the best of your ability, or tell us when something isn't working",
+       "Attend scheduled check-in calls or give reasonable notice if you need to reschedule",
+       "Respond to communications within a reasonable time so we can adjust your plan",
+       "Treat the coach and any team members with respect"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Communication and response times",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Coaching includes daily WhatsApp support during normal working hours, Monday to Friday. We aim to respond to messages within 24 hours on working days. Weekly check-in calls are scheduled in advance and last approximately 30 to 45 minutes."
+     },
+     {
+      "t": "p",
+      "v": "WhatsApp support is intended for plan-related questions, accountability and adjustments. Urgent medical concerns must be directed to a qualified medical professional."
+     }
+    ]
+   },
+   {
+    "h": "Intellectual property",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "All nutrition plans, training programmes, written guidance, videos and other materials provided to you remain the intellectual property of Magna Heath LTD. They are licensed to you for personal use only."
+     },
+     {
+      "t": "p",
+      "v": "You may not share, resell, publish or redistribute any plan, document or programme provided as part of your coaching without our prior written consent."
+     }
+    ]
+   },
+   {
+    "h": "Confidentiality",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We treat your personal information, health information, photos and progress data as confidential and use them only as needed to deliver your coaching. We will not share testimonials, before-and-after photos or identifying details publicly without your explicit consent."
+     },
+     {
+      "t": "p",
+      "v": "For details on how we handle your data, please see our Privacy Policy."
+     }
+    ]
+   },
+   {
+    "h": "Results and expectations",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Results from coaching depend on a wide range of factors including consistency, effort, biology, sleep, stress and life circumstances. While we work hard to deliver outcomes for every client, we cannot and do not guarantee specific physical, body composition or performance results."
+     },
+     {
+      "t": "p",
+      "v": "Any testimonials or client outcomes shown on this website reflect those individuals' experiences and are not a promise of identical results."
+     }
+    ]
+   },
+   {
+    "h": "Limitation of liability",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Nothing in these terms limits our liability for death or personal injury caused by our negligence, fraud, or any other liability that cannot be excluded under UK law."
+     },
+     {
+      "t": "p",
+      "v": "Subject to the above, our total liability to you in respect of any claim arising from your coaching engagement is limited to the total fees paid by you under that engagement."
+     },
+     {
+      "t": "p",
+      "v": "We are not liable for indirect or consequential losses, or for any injury, illness or loss arising from your failure to follow medical advice, your dishonest disclosure of relevant health information, or activity undertaken outside the scope of the agreed plan."
+     }
+    ]
+   },
+   {
+    "h": "Termination",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We may terminate or pause your coaching with immediate effect if you breach a material term of this agreement, behave abusively toward us, or make our continued involvement unsafe or impracticable. In such cases, fees already paid are not refundable."
+     },
+     {
+      "t": "p",
+      "v": "You may terminate your coaching by giving us notice in writing. Refunds after the cooling-off period are at our discretion as set out in Section 07."
+     }
+    ]
+   },
+   {
+    "h": "Third-party links",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "Our website may link to third-party websites or services. We are not responsible for the content, accuracy or practices of those third parties."
+     }
+    ]
+   },
+   {
+    "h": "Changes to these terms",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "We may update these Terms and Conditions from time to time. The latest version will always be published on this page with the effective date shown at the top. Material changes affecting existing clients will be communicated directly."
+     }
+    ]
+   },
+   {
+    "h": "Governing law and jurisdiction",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "These Terms and Conditions are governed by the laws of England and Wales. Any dispute arising under or in connection with them is subject to the exclusive jurisdiction of the courts of England and Wales."
+     }
+    ]
+   },
+   {
+    "h": "Contact",
+    "blocks": [
+     {
+      "t": "p",
+      "v": "For any questions about these Terms and Conditions, please contact us."
+     },
+     {
+      "t": "address",
+      "v": [
+       "Magna Heath LTD",
+       "Trading as Pharm Fitness",
+       "Unit 29 Technology Centre, Epinal Way",
+       "Loughborough, Leicestershire, LE11 3GE",
+       "Email: shyam.nansi@gmail.com"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

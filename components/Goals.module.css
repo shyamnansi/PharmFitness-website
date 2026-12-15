@@ -1,0 +1,23 @@
+.section { padding-top: var(--section); text-align: center; overflow: hidden; }
+.lede { margin-top: 16px; }
+.flow {
+  --u: 270px; position: relative; height: 520px; margin-top: 64px;
+  touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab;
+}
+.flow[data-dragging] { cursor: grabbing; }
+.card {
+  position: absolute; top: 50%; left: 50%; width: 300px; aspect-ratio: 3 / 4; overflow: hidden;
+  will-change: transform; cursor: inherit; -webkit-tap-highlight-color: transparent;
+}
+.card img { object-fit: cover; pointer-events: none; }
+.card i { position: absolute; inset: 40% 0 0; background: linear-gradient(to top, rgba(10,10,11,.85), rgba(10,10,11,0)); }
+.card b { position: absolute; left: 24px; right: 24px; bottom: 28px; font-weight: 500; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; text-wrap: balance; }
+.line { font-size: 18px; color: var(--text-2); max-width: 460px; margin: 40px auto 0; min-height: 3em; padding: 0 var(--gut); animation: fade .5s ease both; }
+@keyframes fade { from { opacity: 0; } }
+@media (max-width: 720px) {
+  .section { padding-top: 120px; }
+  .flow { --u: 200px; height: 380px; margin-top: 40px; }
+  .card { width: 220px; }
+  .card b { font-size: 20px; bottom: 22px; left: 18px; right: 18px; }
+  .line { font-size: 16px; margin-top: 28px; }
+}

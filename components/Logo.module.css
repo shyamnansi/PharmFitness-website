@@ -1,0 +1,2 @@
+.logo { font-family: var(--font-logo), Impact, sans-serif; font-size: 22px; letter-spacing: .04em; line-height: 1; }
+.logo span { color: var(--dim); }

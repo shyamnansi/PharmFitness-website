@@ -1,0 +1,8 @@
+.foot { display: flex; align-items: center; gap: 32px; padding: 36px var(--gut); font-size: 14px; color: var(--dim); }
+.foot > span:first-child { color: var(--white); }
+.foot nav { margin-left: auto; display: flex; gap: 28px; }
+.foot a:hover { color: var(--white); }
+@media (max-width: 720px) {
+  .foot { flex-wrap: wrap; gap: 12px 24px; padding: 32px var(--gut) 44px; }
+  .foot nav { margin-left: 0; width: 100%; }
+}

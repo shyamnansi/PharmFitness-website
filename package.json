@@ -1,0 +1,22 @@
+{
+  "name": "pharm-fitness",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4180",
+    "build": "next build",
+    "start": "npx serve out -l 4180"
+  },
+  "engines": { "node": ">=20.9" },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "typescript": "5.7.2"
+  }
+}

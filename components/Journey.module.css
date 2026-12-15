@@ -1,0 +1,34 @@
+.section { padding-top: var(--section); }
+.section h2, .lede { text-align: center; }
+.lede { margin-top: 16px; font-size: 18px; }
+.list { position: relative; width: min(1100px, 100% - 2 * var(--gut)); margin: 96px auto 0; }
+.svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.step { position: relative; display: flex; align-items: center; margin-bottom: 90px; }
+.step:last-child { margin-bottom: 0; }
+.photo { position: relative; width: 40%; aspect-ratio: 4 / 3; flex: none; overflow: hidden; transition: opacity .5s; }
+.photo img { object-fit: cover; object-position: 50% 30%; }
+.card {
+  position: relative; z-index: 2; width: 38.2%; margin-left: -60px; padding: 32px 34px 34px;
+  background: var(--card); border: 1px solid var(--card-line); transition: opacity .5s, border-color .5s;
+}
+.r { flex-direction: row-reverse; }
+.r .card { margin-left: 0; margin-right: -60px; }
+.when { font-size: 14px; color: var(--dim); font-weight: 500; }
+.card h3 { font-size: clamp(30px, 3.6vw, 40px); margin-top: 10px; }
+.card p { font-size: 17px; color: #cfcecb; margin-top: 12px; }
+.dim .photo { opacity: .28; }
+.dim .card { opacity: .35; }
+.now .card { border-color: var(--white); }
+.cta { display: flex; justify-content: center; gap: 28px; align-items: center; margin-top: 96px; }
+.note { font-size: 16px; color: var(--dim); }
+@media (max-width: 720px) {
+  .section { padding-top: 120px; }
+  .section h2 { font-size: 36px; }
+  .list { width: auto; margin: 48px var(--gut) 0; padding-left: 28px; }
+  .step, .r { display: block; margin-bottom: 44px; }
+  .photo { width: 100%; }
+  .card, .r .card { width: auto; margin: -36px 0 0 16px; padding: 24px 22px 26px; }
+  .card h3 { font-size: 30px; }
+  .card p { font-size: 16px; }
+  .cta { flex-direction: column; align-items: stretch; padding: 0 var(--gut); margin-top: 56px; gap: 18px; text-align: center; }
+}
